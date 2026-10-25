@@ -33749,6 +33749,13 @@
       "reason": "domain suffix coverage"
     },
     {
+      "rule": "DOMAIN-SUFFIX,ctr.po-kaki-to.com",
+      "category": "ads",
+      "overlap_with": "global",
+      "winner": "ads",
+      "reason": "domain suffix coverage"
+    },
+    {
       "rule": "DOMAIN-SUFFIX,ctripatm.cn",
       "category": "ads",
       "overlap_with": "domestic",
@@ -70864,13 +70871,6 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,icloud-content.com.cn",
-      "category": "apple",
-      "overlap_with": "domestic",
-      "winner": "apple",
-      "reason": "domain suffix coverage"
-    },
-    {
-      "rule": "DOMAIN-SUFFIX,icloud.cn",
       "category": "apple",
       "overlap_with": "domestic",
       "winner": "apple",
