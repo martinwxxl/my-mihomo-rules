@@ -165,6 +165,7 @@ rules:
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 - DOMAIN-SUFFIX,lan,DIRECT
 - DOMAIN-SUFFIX,local,DIRECT
+- DOMAIN,wa.me,即时通讯
 - RULE-SET,ads-domain,广告拦截
 - RULE-SET,ads-classical,广告拦截
 - RULE-SET,speedtest-domain,网络测试
