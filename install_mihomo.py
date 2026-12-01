@@ -5,6 +5,8 @@ import io
 import os
 from pathlib import Path
 import platform
+import time
+import urllib.error
 import urllib.request
 import zipfile
 
@@ -18,8 +20,16 @@ if __name__ == "__main__":
     if platform.machine().lower() not in ("amd64", "x86_64"):
         raise SystemExit("Installer supports amd64 only; supply your own verified Mihomo for other architectures")
     name, digest = ASSETS[platform.system()]
-    with urllib.request.urlopen(f"https://github.com/MetaCubeX/mihomo/releases/download/{VERSION}/{name}", timeout=120) as response:
-        data = response.read()
+    url = f"https://github.com/MetaCubeX/mihomo/releases/download/{VERSION}/{name}"
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=120) as response:
+                data = response.read()
+            break
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
     if hashlib.sha256(data).hexdigest() != digest:
         raise SystemExit("Mihomo asset checksum mismatch")
     target = Path("runtime") / ("mihomo.exe" if platform.system() == "Windows" else "mihomo")

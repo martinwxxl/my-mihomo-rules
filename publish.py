@@ -67,7 +67,9 @@ if __name__ == "__main__":
         git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
         git("add", ".")
         changed = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=path, env=env).returncode
-        if changed:
+        if changed not in (0, 1):
+            raise subprocess.CalledProcessError(changed, ["git", "diff", "--cached", "--quiet"])
+        if changed == 1:
             git("commit", "-m", "Publish validated rules from " + os.environ["GITHUB_SHA"])
             git("push", "origin", "HEAD:refs/heads/release")
         else:

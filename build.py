@@ -155,6 +155,8 @@ def make_config(index, priority, fmt, local=False):
     rules = ["IP-CIDR,127.0.0.0/8,DIRECT,no-resolve", "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
              "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve", "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
              "DOMAIN-SUFFIX,lan,DIRECT", "DOMAIN-SUFFIX,local,DIRECT"]
+    if "im" in priority:
+        rules.append("DOMAIN,wa.me,即时通讯")
     for category in priority:
         entries = [("classical", f"rules/{category}.yaml")] if fmt == "yaml" else index[category]
         for behavior, path in entries:
@@ -183,9 +185,14 @@ def guard_drop(previous, source_counts, limit):
     if not previous:
         return
     old = json.loads(Path(previous).read_text(encoding="utf-8"))
+    previous_counts = old.get("source_counts") if isinstance(old, dict) else None
+    if not isinstance(previous_counts, dict) or not previous_counts:
+        raise ValueError("Previous release manifest lacks nonempty source_counts")
+    if any(type(count) is not int or count < 1 for count in previous_counts.values()):
+        raise ValueError("Previous release manifest contains invalid source counts")
     for name, count in source_counts.items():
-        before = old.get("source_counts", {}).get(name)
-        if before and count < before * (1 - limit):
+        before = previous_counts.get(name)
+        if before is not None and count < before * (1 - limit):
             raise ValueError(f"{name}: suspicious source shrink {before} -> {count}")
 
 

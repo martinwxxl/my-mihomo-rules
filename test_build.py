@@ -71,6 +71,21 @@ rule-providers: {}
                 guard_drop(previous, {"Emby": 49}, 0.5)
             guard_drop(previous, {"Emby": 50}, 0.5)
 
+    def test_invalid_previous_source_counts_abort(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            previous = Path(temporary) / "manifest.json"
+            for document in ([], {}, {"source_counts": {}}, {"source_counts": []},
+                             *({"source_counts": {"Emby": count}}
+                               for count in (0, -1, True, "100", 1.5))):
+                with self.subTest(document=document):
+                    previous.write_text(json.dumps(document))
+                    with self.assertRaisesRegex(ValueError, "Previous release manifest"):
+                        guard_drop(previous, {"Emby": 1}, 0.5)
+
+            previous.write_text(json.dumps({"source_counts": {"Emby": 100}}))
+            guard_drop(previous, {"Emby": 100, "NewSource": 1}, 0.5)
+            guard_drop(None, {"Emby": 1}, 0.5)
+
 
     def test_publish_rejects_traversal(self):
         with tempfile.TemporaryDirectory() as temporary:
