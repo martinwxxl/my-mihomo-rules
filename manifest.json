@@ -2,7 +2,7 @@
   "schema": 1,
   "upstream": "blackmatrix7/ios_rule_script",
   "upstream_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "builder_commit": "cbf681147d6eb87a2fcbed440ede2f0b211984f4",
+  "builder_commit": "94711b65c720dae91fcac5b5cd1e5722068a85e3",
   "mihomo": "Mihomo Meta v1.19.32 linux amd64 with go1.26.8 Wed Sep 30 16:55:19 UTC 2026\nUse tags: with_gvisor",
   "priority": [
     "speedtest",
@@ -206,6 +206,7 @@
     "url": "https://raw.githubusercontent.com/666OS/YYDS/a6c60eff3be764644d7b50844a4c4a064c678221/mihomo/config/cn/Pro_cn.yaml",
     "sha256": "f7c8862be099ce3d6b4aed28550a2339c0938a28aaf657671695661d194297db",
     "changes": [
+      "remove 广告拦截 group",
       "rules",
       "rule-providers",
       "ipv6=false",
