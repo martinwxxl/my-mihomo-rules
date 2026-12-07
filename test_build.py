@@ -25,9 +25,13 @@ rule-providers: {}
 """
         generated = make_config({}, ["domesticmedia", "domestic"], "yaml")
         rendered = yaml.safe_load(render_template(template, generated))
-        self.assertTrue(rendered['ipv6'])
-        self.assertTrue(rendered['dns']['ipv6'])
+        self.assertFalse(rendered['ipv6'])
+        self.assertFalse(rendered['dns']['ipv6'])
         self.assertEqual(rendered['dns']['nameserver'], ['https://dns.example/dns-query'])
+        for enabled_template in (template, template.replace('ipv6: false', 'ipv6: true')):
+            rebuilt = yaml.safe_load(render_template(enabled_template, generated))
+            self.assertFalse(rebuilt['ipv6'])
+            self.assertFalse(rebuilt['dns']['ipv6'])
         expected_groups = yaml.safe_load(template)['proxy-groups']
         expected_groups[0]['proxies'] = ['香港策略', '台湾策略', '日本策略', '狮城策略', '韩国策略', '美国策略']
         self.assertEqual(rendered['proxy-groups'], expected_groups)
