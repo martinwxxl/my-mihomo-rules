@@ -57,7 +57,7 @@ socks-port: 7891
 redir-port: 7892
 mixed-port: 7893
 tproxy-port: 7895
-ipv6: true
+ipv6: false
 allow-lan: false
 unified-delay: true
 tcp-concurrent: true
@@ -99,7 +99,7 @@ tun:
 # DNS设置
 dns:
   enable: true
-  ipv6: true
+  ipv6: false
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
   default-nameserver: [119.29.29.29, 180.184.1.1, 223.5.5.5]
@@ -157,7 +157,7 @@ proxy-groups:
   - { name: 韩国均衡, <<: *load-balance, filter: *filter-kr, icon: https://github.com/Koolson/Qure/raw/master/IconSet/Color/Round_Robin_1.png }
   - { name: 美国均衡, <<: *load-balance, filter: *filter-us, icon: https://github.com/Koolson/Qure/raw/master/IconSet/Color/Round_Robin_1.png }
 
-# 规则路由：仅规则来源改为自建仓库；IPv6 按用户要求开启
+# 规则路由：仅规则来源改为自建仓库；IPv6 默认关闭以兼容当前网络
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

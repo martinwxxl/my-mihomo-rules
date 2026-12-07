@@ -2,7 +2,7 @@
   "schema": 1,
   "upstream": "blackmatrix7/ios_rule_script",
   "upstream_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "builder_commit": "b3cf50ea1ae869a9be0c5465d3abb67af565b4f4",
+  "builder_commit": "04cedf73d746e11e9e2baee52acae3c6f827bbd8",
   "mihomo": "Mihomo Meta v1.19.32 linux amd64 with go1.26.8 Wed Sep 30 16:55:19 UTC 2026\nUse tags: with_gvisor",
   "priority": [
     "ads",
@@ -222,8 +222,8 @@
     "changes": [
       "rules",
       "rule-providers",
-      "ipv6=true",
-      "dns.ipv6=true",
+      "ipv6=false",
+      "dns.ipv6=false",
       "故障转移.proxies=香港,台湾,日本,狮城,韩国,美国"
     ]
   }
