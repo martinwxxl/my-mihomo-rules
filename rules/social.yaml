@@ -1,6 +1,7 @@
 payload:
 - DOMAIN-KEYWORD,instagram
 - DOMAIN-KEYWORD,twitter
+- DOMAIN-SUFFIX,ads-twitter.com
 - DOMAIN-SUFFIX,airhorn.solutions
 - DOMAIN-SUFFIX,airhornbot.com
 - DOMAIN-SUFFIX,bigbeans.solutions
@@ -45,6 +46,7 @@ payload:
 - DOMAIN-SUFFIX,reddituploads.com.cdn-cf.behance.net
 - DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com
 - DOMAIN-SUFFIX,t.co
+- DOMAIN-SUFFIX,tellapart.com
 - DOMAIN-SUFFIX,tweetdeck.com
 - DOMAIN-SUFFIX,twimg.co
 - DOMAIN-SUFFIX,twimg.com

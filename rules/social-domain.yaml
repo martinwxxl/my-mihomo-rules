@@ -1,4 +1,5 @@
 payload:
+- +.ads-twitter.com
 - +.airhorn.solutions
 - +.airhornbot.com
 - +.bigbeans.solutions
@@ -43,6 +44,7 @@ payload:
 - +.reddituploads.com.cdn-cf.behance.net
 - +.reddituploads.com.cdn-cf.dropbox.com
 - +.t.co
+- +.tellapart.com
 - +.tweetdeck.com
 - +.twimg.co
 - +.twimg.com

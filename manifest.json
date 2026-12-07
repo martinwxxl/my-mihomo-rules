@@ -2,10 +2,9 @@
   "schema": 1,
   "upstream": "blackmatrix7/ios_rule_script",
   "upstream_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "builder_commit": "04cedf73d746e11e9e2baee52acae3c6f827bbd8",
+  "builder_commit": "cbf681147d6eb87a2fcbed440ede2f0b211984f4",
   "mihomo": "Mihomo Meta v1.19.32 linux amd64 with go1.26.8 Wed Sep 30 16:55:19 UTC 2026\nUse tags: with_gvisor",
   "priority": [
-    "ads",
     "speedtest",
     "im",
     "social",
@@ -24,7 +23,6 @@
     "domestic"
   ],
   "source_counts": {
-    "AdvertisingLite": 38066,
     "Apple": 1592,
     "China": 3721,
     "ChinaIPs": 19619,
@@ -45,7 +43,6 @@
     "Line": 24,
     "Microsoft": 670,
     "OpenAI": 35,
-    "Privacy": 39936,
     "Proxy": 6985,
     "Reddit": 8,
     "Speedtest": 8,
@@ -54,30 +51,24 @@
     "Whatsapp": 17
   },
   "category_counts": {
-    "ads": 78002,
     "speedtest": 8,
     "im": 87,
-    "social": 72,
-    "ai": 68,
+    "social": 74,
+    "ai": 71,
     "development": 99,
     "emby": 52,
-    "streaming": 2247,
+    "streaming": 2255,
     "games": 612,
     "crypto": 43,
-    "google": 680,
+    "google": 695,
     "facebook": 563,
-    "microsoft": 629,
+    "microsoft": 633,
     "apple": 1562,
-    "domesticmedia": 380,
-    "global": 6523,
-    "domestic": 23144
+    "domesticmedia": 392,
+    "global": 6524,
+    "domestic": 23217
   },
   "sources": {
-    "AdvertisingLite": {
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AdvertisingLite/AdvertisingLite_Classical.yaml",
-      "sha256": "f1273a862ad8ca3f930ba5286a935cb78e710ff4184055431b49c957b4379c02",
-      "header": "# NAME: AdvertisingLite\n# AUTHOR: blackmatrix7\n# REPO: https://github.com/blackmatrix7/ios_rule_script\n# UPDATED: 2025-12-08 02:03:38\n# DOMAIN: 23753\n# DOMAIN-KEYWORD: 187\n# DOMAIN-SUFFIX: 13939\n# IP-CIDR: 186\n# IP-CIDR6: 1\n# TOTAL: 38066"
-    },
     "Apple": {
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Apple/Apple_Classical.yaml",
       "sha256": "635fa6c279ba3616e82a0334818fdeac99ac46c8d1a309490aefcce438cb6ea6",
@@ -177,11 +168,6 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/OpenAI/OpenAI.yaml",
       "sha256": "cf66c50e7cfbe0aa0e9e249bfa8897d152ae35b38ab6db2936ef62860b7b61b4",
       "header": "# NAME: OpenAI\n# AUTHOR: blackmatrix7\n# REPO: https://github.com/blackmatrix7/ios_rule_script\n# UPDATED: 2025-06-06 09:20:00\n# DOMAIN: 7\n# DOMAIN-KEYWORD: 1\n# DOMAIN-SUFFIX: 24\n# IP-ASN: 1\n# IP-CIDR: 2\n# TOTAL: 35"
-    },
-    "Privacy": {
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Privacy/Privacy_Classical.yaml",
-      "sha256": "ce57bd0498deb45f34c71f35cebca16bb26348c97214829d771a28ee752348c2",
-      "header": "# NAME: Privacy\n# AUTHOR: blackmatrix7\n# REPO: https://github.com/blackmatrix7/ios_rule_script\n# UPDATED: 2025-12-08 02:06:17\n# DOMAIN: 19\n# DOMAIN-KEYWORD: 9\n# DOMAIN-SUFFIX: 39897\n# IP-CIDR: 11\n# TOTAL: 39936"
     },
     "Proxy": {
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Proxy/Proxy_Classical.yaml",

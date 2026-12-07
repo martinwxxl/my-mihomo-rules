@@ -166,7 +166,6 @@ rules:
 - DOMAIN-SUFFIX,lan,DIRECT
 - DOMAIN-SUFFIX,local,DIRECT
 - DOMAIN,wa.me,即时通讯
-- RULE-SET,ads-classical,广告拦截
 - RULE-SET,speedtest-classical,网络测试
 - RULE-SET,im-classical,即时通讯
 - RULE-SET,social-classical,社交平台
@@ -185,13 +184,6 @@ rules:
 - RULE-SET,domestic-classical,国内流量
 - MATCH,漏网之鱼
 rule-providers:
-  ads-classical:
-    type: http
-    behavior: classical
-    format: yaml
-    path: ./rules/ads.yaml
-    url: https://raw.githubusercontent.com/martinwxxl/my-mihomo-rules/release/rules/ads.yaml
-    interval: 86400
   speedtest-classical:
     type: http
     behavior: classical

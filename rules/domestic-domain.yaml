@@ -22,6 +22,7 @@ payload:
 - +.119you.com
 - +.12306.com
 - +.123juzi.com
+- +.123juzi.net
 - +.123pan.com
 - +.123u.com
 - +.126.com
@@ -162,11 +163,14 @@ payload:
 - +.4399youpai.com
 - +.4399youxi.com
 - +.4399yyy.com
+- +.4paradigm.com
 - +.500.com
 - +.500d.me
 - +.5054399.com
 - +.5054399.net
+- +.50bang.org
 - +.51.com
+- +.51.la
 - +.510you.com
 - +.517lppz.com
 - +.51ccd.com
@@ -184,6 +188,7 @@ payload:
 - +.51nod.com
 - +.51sole.com
 - +.51wendang.com
+- +.51yes.com
 - +.51ym.me
 - +.5253.com
 - +.52hxw.com
@@ -280,7 +285,10 @@ payload:
 - +.acplay.net
 - +.acs.org
 - +.acwing.com
+- +.adimages.sina.com.hk
+- +.admin5.com
 - +.adobesc.com
+- +.adxvip.com
 - +.af-south-1.myhuaweicloud.com
 - +.afdian.net
 - +.afdiancdn.com
@@ -289,6 +297,7 @@ payload:
 - +.agconnect.link
 - +.agora.io
 - +.agoralab.co
+- +.agrantsem.com
 - +.ahitv.com
 - +.aiaa.org
 - +.aicdn.com
@@ -354,6 +363,7 @@ payload:
 - +.alipay.com
 - +.alipay.hk
 - +.alipaydns.com
+- +.alipaylog.com
 - +.alipaymo.com
 - +.alipayobjects.com
 - +.alipayplus.com
@@ -377,6 +387,7 @@ payload:
 - +.aliyundrive.net
 - +.alizhaopin.com
 - +.alloyteam.com
+- +.allyes.com
 - +.alphassl.com
 - +.amap.com
 - +.amapauto.com
@@ -390,6 +401,7 @@ payload:
 - +.anjuke.com
 - +.anjukestatic.com
 - +.annualreviews.org
+- +.anquan.org
 - +.anquanke.com
 - +.anruan.com
 - +.antfin.com
@@ -446,7 +458,9 @@ payload:
 - +.baidufree.com
 - +.baidupan.com
 - +.baidupcs.com
+- +.baidustatic.com
 - +.baifae.com
+- +.baifendian.com
 - +.baifubao.com
 - +.baihe.com
 - +.baijiayun.com
@@ -497,6 +511,7 @@ payload:
 - +.bianews.com
 - +.bibaodao.com
 - +.bidchance.com
+- +.biddingx.com
 - +.bihu.com
 - +.biji.com
 - +.bio-equip.com
@@ -509,6 +524,7 @@ payload:
 - +.bitecoin.com
 - +.biyehome.net
 - +.bjango.com
+- +.bjcathay.com
 - +.bjinfobank.com
 - +.bjyouth.net
 - +.bkapigw.com
@@ -774,6 +790,7 @@ payload:
 - +.clarivate.com
 - +.clashroyaleapp.com
 - +.classix-unlimited.co.uk
+- +.click.qianqian.com
 - +.clk1.top
 - +.cloud-beijing.com
 - +.cloud-hebi.com
@@ -881,6 +898,7 @@ payload:
 - +.cmf.ltd
 - +.cmfchina.com
 - +.cmfu.com
+- +.cmpassport.com
 - +.cn
 - +.cn-east-2.myhuaweicloud.com
 - +.cn-east-3.myhuaweicloud.com
@@ -919,6 +937,7 @@ payload:
 - +.cnsuning.com
 - +.cnthinkers.com
 - +.cnweblog.com
+- +.cnzz.com
 - +.cocodiy.com
 - +.code666.com
 - +.codechina.net
@@ -952,6 +971,7 @@ payload:
 - +.crsky.com
 - +.cryuantafund.com
 - +.csair.com
+- +.csbew.com
 - +.csc108.com
 - +.csci.hk
 - +.csdn.com
@@ -1071,6 +1091,7 @@ payload:
 - +.discuz.org
 - +.diyiyou.com
 - +.dj99.com
+- +.dl-vip.pcfaster.baidu.co.th
 - +.dl.delivery.mp.microsoft.com
 - +.dler.cloud
 - +.dlgslb.net
@@ -1102,6 +1123,7 @@ payload:
 - +.dongchediapp.com
 - +.dongguantoday.com
 - +.dongting.com
+- +.dopa.com
 - +.doticloud.com
 - +.douban.com
 - +.douban.fm
@@ -1125,6 +1147,7 @@ payload:
 - +.dreams-travel.com
 - +.drivergenius.com
 - +.dtstatic.com
+- +.duapps.com
 - +.duba.com
 - +.duba.net
 - +.dui.ai
@@ -1141,6 +1164,7 @@ payload:
 - +.duxiu.com
 - +.dwion.com
 - +.dwstatic.com
+- +.dxpmedia.com
 - +.dxycdn.com
 - +.dxzq.net
 - +.dyhjw.com
@@ -1183,6 +1207,7 @@ payload:
 - +.elecfans.com
 - +.elemecdn.com
 - +.elong.com
+- +.emarbox.com
 - +.emas-poc.com
 - +.emerald.com
 - +.empornium.me
@@ -1202,6 +1227,7 @@ payload:
 - +.eudic.net
 - +.everbright.com
 - +.ewqcxz.com
+- +.ex.puata.info
 - +.excelhome.net
 - +.exmailgz.com
 - +.expreview.com
@@ -1218,6 +1244,7 @@ payload:
 - +.fanli.com
 - +.fanqienovel.com
 - +.fanxian.com
+- +.fastapi.net
 - +.fastcdn.com
 - +.fbank.com
 - +.fdcyun.com
@@ -1236,6 +1263,7 @@ payload:
 - +.fengcx.com
 - +.fengedu.com
 - +.fengimg.com
+- +.fengkongcloud.com
 - +.fengniao.com
 - +.fengxian110.com
 - +.fenxi.com
@@ -1341,10 +1369,12 @@ payload:
 - +.geekpark.net
 - +.geetest.com
 - +.geilicdn.com
+- +.getui.com
 - +.gezida.com
 - +.gfan.com
 - +.gfund.com
 - +.gifshow.com
+- +.giocdn.com
 - +.gitcode.com
 - +.gitcode.net
 - +.gitee.com
@@ -1380,9 +1410,11 @@ payload:
 - +.gracg.com
 - +.gree.com
 - +.greenxiazai.com
+- +.growingio.com
 - +.grzq.com
 - +.gsadds.com
 - +.gszq.com
+- +.gtags.net
 - +.gtarsc.com
 - +.gtgres.com
 - +.gtimg.com
@@ -1681,11 +1713,13 @@ payload:
 - +.ip.la
 - +.ip138.com
 - +.ipapark.com
+- +.ipinyou.com
 - +.ipip.net
 - +.ipplus360.com
 - +.iprdp.net
 - +.ipssh.net
 - +.iranshao.com
+- +.irs01.com
 - +.isd.com
 - +.ishumei.com
 - +.ispqcloud.com
@@ -1798,6 +1832,7 @@ payload:
 - +.jdcloudvideo.net
 - +.jdcloudwaf.com
 - +.jddapeigou.com
+- +.jddebug.com
 - +.jddglobal.com
 - +.jdemall.com
 - +.jdfw1.com
@@ -1827,6 +1862,7 @@ payload:
 - +.jiasu.bohe.com
 - +.jiasuhui.com
 - +.jiasule.com
+- +.jiathis.com
 - +.jiayuan.com
 - +.jiazhao.com
 - +.jibencaozuo.com
@@ -1911,6 +1947,7 @@ payload:
 - +.kechuang.org
 - +.keepcdn.com
 - +.keepfrds.com
+- +.kejet.net
 - +.ketangpai.com
 - +.kf5.com
 - +.kgimg.com
@@ -2007,6 +2044,7 @@ payload:
 - +.lanzouw.com
 - +.lanzoux.com
 - +.lanzouy.com
+- +.laomaotao.net
 - +.laomaotao.org
 - +.lapin365.com
 - +.larksuite.com
@@ -2097,6 +2135,7 @@ payload:
 - +.luckyair.net
 - +.ludashi.com
 - +.ludoworld.net
+- +.lufax.com
 - +.lufaxcdn.com
 - +.lufunds.com
 - +.lunwengo.net
@@ -2153,6 +2192,7 @@ payload:
 - +.me4399.com
 - +.mechina.org
 - +.media.paperclipclub.net
+- +.mediav.com
 - +.medicexam.net
 - +.mei.com
 - +.meifang.com
@@ -2160,6 +2200,7 @@ payload:
 - +.meilishuo.com
 - +.meimingteng.com
 - +.meipai.com
+- +.meiqia.com
 - +.meishichina.com
 - +.meishij.net
 - +.meitu.com
@@ -2181,6 +2222,7 @@ payload:
 - +.miaomiaozhe.com
 - +.miaopai.com
 - +.miaostreet.com
+- +.miaozhen.com
 - +.midasbuy.com
 - +.miercn.com
 - +.migucloud.com
@@ -2205,11 +2247,13 @@ payload:
 - +.miwifi.com
 - +.miyoushe.com
 - +.mjia.cc
+- +.mlt01.com
 - +.mmarket.com
 - +.mmarket6.com
 - +.mmbang.com
 - +.mmbang.info
 - +.mndqlib.net
+- +.mob.com
 - +.mobike.com
 - +.mobmore.com
 - +.mofang.com
@@ -2310,12 +2354,15 @@ payload:
 - +.nowscore.com
 - +.npmmirror.com
 - +.nruan.com
+- +.ntalker.com
 - +.nuomi.com
 - +.nvsheng.com
 - +.nx-sc.com
 - +.nzbdw.com
 - +.nzsiteres.com
 - +.nzwgs.com
+- +.oadz.com
+- +.oascentral.sina.com.hk
 - +.ocwms.com
 - +.oecd-ilibrary.org
 - +.oeeee.com
@@ -2328,6 +2375,7 @@ payload:
 - +.ol-img.com
 - +.oldboyedu.com
 - +.oncdp.com
+- +.oneapm.com
 - +.onegreen.net
 - +.oneplus.com
 - +.oneplus.net
@@ -2534,12 +2582,14 @@ payload:
 - +.qqshuoshuo.com
 - +.qqurl.com
 - +.qschou.com
+- +.qtmojo.com
 - +.qudong.com
 - +.qugame.com
 - +.qunar.com
 - +.qunarzz.com
 - +.qunjielong.com
 - +.quumibao.com
+- +.quyaoya.com
 - +.qyer.com
 - +.qyerstatic.com
 - +.qyunapp.com
@@ -2567,6 +2617,7 @@ payload:
 - +.routewize.com
 - +.rrmj.tv
 - +.rsc.org
+- +.rtbasia.com
 - +.ru-northwest-2.myhuaweicloud.com
 - +.ruan8.com
 - +.ruanmei.com
@@ -2590,6 +2641,7 @@ payload:
 - +.saraba1st.com
 - +.sbsjk.com
 - +.sc96655.com
+- +.scdng.com
 - +.sciencedirect.com
 - +.scomper.me
 - +.scopus.com
@@ -2771,6 +2823,7 @@ payload:
 - +.tamaegis.com
 - +.tandfonline.com
 - +.tangeche.com
+- +.tanx.com
 - +.tanxlog.istreamsche.com
 - +.tao123.com
 - +.taobao.com
@@ -3002,6 +3055,7 @@ payload:
 - +.udacity.com
 - +.uewaf.com
 - +.ufileos.com
+- +.ugdtimg.com
 - +.uggame.com
 - +.ugslb.com
 - +.ugslb.info
@@ -3016,6 +3070,8 @@ payload:
 - +.umeng.com
 - +.umengcloud.com
 - +.umetrip.com
+- +.umsns.com
+- +.umtrack.com
 - +.un.org
 - +.unaming.info
 - +.unaming.net
@@ -3043,9 +3099,11 @@ payload:
 - +.uucl.vip
 - +.uuu9.com
 - +.uxengine.net
+- +.uyunad.com
 - +.uzzf.com
 - +.v5875.com
 - +.value500.com
+- +.vamaker.com
 - +.vancl.com
 - +.vanclimg.com
 - +.vaptcha.com
@@ -3106,6 +3164,7 @@ payload:
 - +.webgame163.com
 - +.webofknowledge.com
 - +.webqxs.com
+- +.webterren.com
 - +.wechat.com
 - +.wegame.com
 - +.wegamedeveloper.com
@@ -3134,6 +3193,7 @@ payload:
 - +.wework-studio.com
 - +.wf.pub
 - +.wfdata.club
+- +.whalecloud.com
 - +.whatismyip.com
 - +.whccb.com
 - +.whlovehome.com
@@ -3173,6 +3233,7 @@ payload:
 - +.woyoo.com
 - +.wps.com
 - +.wqiis.com
+- +.wrating.com
 - +.wscdns.com
 - +.wscdns.info
 - +.wscdns.org
@@ -3181,6 +3242,7 @@ payload:
 - +.wukong.com
 - +.wukongwenda.com
 - +.wuliujie.com
+- +.wumii.com
 - +.wuming.com
 - +.wuximediaglobal.com
 - +.wxsbank.com
@@ -3192,6 +3254,7 @@ payload:
 - +.xafc.com
 - +.xbiao.com
 - +.xcsc.com
+- +.xdrig.com
 - +.xdwan.com
 - +.xesimg.com
 - +.xf-fund.com
@@ -3279,8 +3342,10 @@ payload:
 - +.yahui.cc
 - +.yangkeduo.com
 - +.yaolan.com
+- +.yaoyl.com
 - +.yaozh.com
 - +.ybccode.com
+- +.yccdn.com
 - +.ycgame.com
 - +.ycrx360.com
 - +.ydamc.com
@@ -3301,6 +3366,7 @@ payload:
 - +.yhd.com
 - +.yicai.com
 - +.yiche.com
+- +.yigao.com
 - +.yigoonet.com
 - +.yihaodian.com
 - +.yihaodianimg.com
@@ -3308,6 +3374,7 @@ payload:
 - +.yiigle.com
 - +.yikaochacha.com
 - +.yikexue.com
+- +.yiliao.hupan.com
 - +.yillionbank.com
 - +.yingjia360.com
 - +.yingjiesheng.com
@@ -3316,6 +3383,7 @@ payload:
 - +.yinxiang.com
 - +.yinyuetai.com
 - +.yinzhaowang.com
+- +.yiqifa.com
 - +.yiqifa.org
 - +.yisu.com
 - +.yitaifang.com
@@ -3381,6 +3449,7 @@ payload:
 - +.yunos.com
 - +.yunpan.com
 - +.yunqishi.net
+- +.yunshipei.com
 - +.yunxiao.com
 - +.yunzhijia.com
 - +.yupoo.com
@@ -3403,6 +3472,7 @@ payload:
 - +.z28j.com
 - +.zaifan.com
 - +.zampda.net
+- +.zampdsp.com
 - +.zastatic.com
 - +.zbjimg.com
 - +.zcjbgame.com
@@ -3425,6 +3495,7 @@ payload:
 - +.zhangyoubao.com
 - +.zhangzishi.cc
 - +.zhanqi.tv
+- +.zhanzhang.net
 - +.zhaodanji.com
 - +.zhaokao.net
 - +.zhaopin.com
@@ -3441,6 +3512,7 @@ payload:
 - +.zhipin.com
 - +.zhisheng.com
 - +.zhixue.com
+- +.zhiziyun.com
 - +.zhongkao.com
 - +.zhuancorp.com
 - +.zhuangjiba.com
@@ -3451,6 +3523,7 @@ payload:
 - +.zhuayoukong.com
 - +.zhubajie.com
 - +.zhugeapi.net
+- +.zhugeio.com
 - +.zhuihd.com
 - +.zhuoyuegame.com
 - +.zijieapi.com

@@ -10,6 +10,7 @@ payload:
 - +.adgoogle.net
 - +.admeld.com
 - +.admob-cn.com
+- +.admob.com
 - +.adsense.com
 - +.adsensecustomsearchads.com
 - +.adsenseformobileapps.com
@@ -30,10 +31,12 @@ payload:
 - +.apigee.com
 - +.app-analytics-services.com
 - +.app-measurement-cn.com
+- +.app-measurement.com
 - +.app-measurement.net
 - +.appbridge.ca
 - +.appbridge.io
 - +.appbridge.it
+- +.apps5.oingo.com
 - +.appspot.com
 - +.apture.com
 - +.area120.com
@@ -165,6 +168,7 @@ payload:
 - +.coova.com
 - +.coova.net
 - +.coova.org
+- +.crashlytics.com
 - +.crbug.com
 - +.creativelab5.com
 - +.crossmediapanel.com
@@ -189,6 +193,8 @@ payload:
 - +.digitalassetlinks.org
 - +.digitalattackmap.com
 - +.doubleclick-cn.net
+- +.doubleclick.com
+- +.doubleclick.net
 - +.episodic.com
 - +.fastlane.ci
 - +.fastlane.tools
@@ -238,6 +244,8 @@ payload:
 - +.googel.com
 - +.googil.com
 - +.googl.com
+- +.google-analytics-cn.com
+- +.google-analytics.com
 - +.google-syndication.com
 - +.google.ad
 - +.google.ae
@@ -451,6 +459,7 @@ payload:
 - +.googlecert.net
 - +.googlecnapps.cn
 - +.googlecode.com
+- +.googlecommerce.com
 - +.googlecompare.co.uk
 - +.googledanmark.com
 - +.googledomains.com
@@ -464,6 +473,7 @@ payload:
 - +.googlemail.com
 - +.googlemaps.com
 - +.googlemashups.com
+- +.googleoptimize-cn.com
 - +.googleoptimize.com
 - +.googlepagecreator.com
 - +.googlephotos.com
@@ -474,7 +484,11 @@ payload:
 - +.googlestore.com
 - +.googlesverige.com
 - +.googlesyndication-cn.com
+- +.googlesyndication.com
+- +.googletagmanager-cn.com
+- +.googletagmanager.com
 - +.googletagservices-cn.com
+- +.googletagservices.com
 - +.googletraveladservices-cn.com
 - +.googletraveladservices.com
 - +.googleusercontent.com
@@ -548,6 +562,7 @@ payload:
 - +.page.link
 - +.pagespeedmobilizer.com
 - +.pageview.mobi
+- +.panoramio.com
 - +.partylikeits1986.org
 - +.paxlicense.org
 - +.picasa.com
