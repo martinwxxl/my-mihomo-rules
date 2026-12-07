@@ -1,4 +1,4 @@
-"""Keep upstream Pro_cn verbatim except rules/providers and requested IPv6/fallback order."""
+"""Keep upstream Pro_cn verbatim except rules/providers and requested IPv6 and proxy-group edits."""
 import copy
 import hashlib
 import re
@@ -17,7 +17,7 @@ def fetch_template(download):
     return text, license_text, {'repository': '666OS/YYDS', 'commit': commit,
         'url': base + 'mihomo/config/cn/Pro_cn.yaml',
         'sha256': hashlib.sha256(text.encode()).hexdigest(),
-        'changes': ['rules', 'rule-providers', 'ipv6=false', 'dns.ipv6=false', '故障转移.proxies=香港,台湾,日本,狮城,韩国,美国']}
+        'changes': ['remove 广告拦截 group', 'rules', 'rule-providers', 'ipv6=false', 'dns.ipv6=false', '故障转移.proxies=香港,台湾,日本,狮城,韩国,美国']}
 
 
 def render_template(text, generated):
@@ -27,6 +27,7 @@ def render_template(text, generated):
     if not separator:
         raise ValueError('Pro_cn rules boundary changed; manual review required')
     prefix = re.sub(r'(?m)^(\s*ipv6:)\s*(?:true|false)\s*$', r'\1 false', prefix)
+    prefix = re.sub(r'(?m)^[ \t]*-[ \t]*\{[ \t]*name:[ \t]*广告拦截[ \t]*,[^\n]*\}[ \t]*(?:#[^\n]*)?\n', '', prefix)
     order = ['香港策略', '台湾策略', '日本策略', '狮城策略', '韩国策略', '美国策略']
     groups = [g for g in original['proxy-groups'] if g['name'] == '故障转移']
     if len(groups) != 1 or groups[0].get('type') != 'fallback':
@@ -45,13 +46,14 @@ def render_template(text, generated):
                                allow_unicode=True, sort_keys=False)
     parsed = yaml.safe_load(rendered)
     expected = copy.deepcopy(original)
+    expected['proxy-groups'] = [g for g in expected['proxy-groups'] if g['name'] != '广告拦截']
     expected['ipv6'] = False
     expected['dns']['ipv6'] = False
     next(g for g in expected['proxy-groups'] if g['name'] == '故障转移')['proxies'] = order
     expected['rules'] = rules
     expected['rule-providers'] = providers
     if parsed != expected:
-        raise ValueError('Unexpected change outside rules/providers/IPv6/fallback order')
+        raise ValueError('Unexpected change outside permitted routing and proxy-group edits')
     groups = {g['name'] for g in parsed['proxy-groups']} | {'DIRECT', 'REJECT', 'REJECT-DROP'}
     for rule in rules:
         target = rule.split(',')[-2] if rule.endswith(',no-resolve') else rule.split(',')[-1]
