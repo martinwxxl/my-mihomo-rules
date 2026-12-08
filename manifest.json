@@ -2,7 +2,7 @@
   "schema": 1,
   "upstream": "blackmatrix7/ios_rule_script",
   "upstream_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "builder_commit": "961017a476be1188f6753e654496d761e2040f55",
+  "builder_commit": "d60a4f05890a47cb631a954898108209c5b164cb",
   "mihomo": "Mihomo Meta v1.19.32 linux amd64 with go1.26.8 Wed Sep 30 16:55:19 UTC 2026\nUse tags: with_gvisor",
   "priority": [
     "speedtest",
